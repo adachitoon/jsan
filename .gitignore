@@ -1,0 +1,15 @@
+# OS/Environment
+.DS_Store
+
+# Python Environments
+00_システム/devtools/transcription/venv/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Secret/Keys (if any)
+.env
+*.pem

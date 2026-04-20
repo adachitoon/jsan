@@ -1,0 +1,13 @@
+クローム操作の拡張機能を入れておく
+https://chromewebstore.google.com/detail/antigravity-browser-exten/eeijfnjmjelapkebgockoeaadonbchdd?pli=1
+
+このフォルダでRemotionを使えるようにして
+
+上でダメなら
+npx skills add remotion-dev/skills
+
+Antigravityの各モデルの残量がわかる拡張機能（無料）
+https://note.com/petabyte_ai/n/nb43e9f43cea3
+
+
+
